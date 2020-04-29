@@ -1,22 +1,23 @@
 Welcome to the ScannerApp2 wiki!
 
-This link includes all of the code and the schema for the database  
+This includes all of the code and the schema for the database 
 
-Where to find certain files. 
+**Where to find certain files. **
 
 ScannerProcessor File 
 
-DataLibrary\BusinessLogic\ScannerProcessor.cs 
+    DataLibrary\BusinessLogic\ScannerProcessor.cs 
 
-This file contains the methods to run the stored procedures that pull the information from the database tables and also inserts into the database tables. The pass() method that checks the IDs’ information is also in this file.  
+    This file contains the methods to run the stored procedures that pull the information from the database tables and 
+    also inserts into the database tables. The pass() method that checks the IDs’ information is also in this file.  
 
   
 
 SqlDataAccess  
 
-DataLibrary\DataAccess\ SqlDataAccess.cs 
+    DataLibrary\DataAccess\ SqlDataAccess.cs 
 
-This file contains the code that will execute the stored procedures to get information to and from the database.  
+    This file contains the code that will execute the stored procedures to get information to and from the database.  
 
   
 
@@ -24,43 +25,45 @@ HomeController
 
 ScannerApp2\Controllers\HomeController.cs 
 
-This file contains code for the windows authentication and the methods for ScannerLog . It also contains the code to insert data into the accessLog.  
-
- 
+    This file contains code for the windows authentication and the methods for ScannerLog . It also contains the code to 
+    insert data into the accessLog.  
 
 Scanner1, Scanner2, and Scanner3 
 
-ScannerApp2\Views\Home\Scanner1.cshtml 
+    ScannerApp2\Views\Home\Scanner1.cshtml 
 
-These are pages that run in their own iframe and display in the index. Scanner1, Scanner2, and Scanner3 display images that are named accordingly by IDCardNumber. This is the portion that changes the border color, inserts the image and displays the Data from underneath the image. 
+    These are pages that run in their own iframe and display in the index. Scanner1, Scanner2, and Scanner3 display images 
+    that are named accordingly by IDCardNumber. This is the portion that changes the border color, inserts the image and 
+    displays the Data from underneath the image. 
 
  
 
 Index 
 
-ScannerApp2\Views\Home\Index.cshtml 
+    ScannerApp2\Views\Home\Index.cshtml 
 
-The Index is the main web page. It has three iframes, label, editor, dropdown list, and submit button. 
+    The Index is the main web page. It has three iframes, label, editor, dropdown list, and submit button. 
 
  
 
 ScannerLog 
 
-ScannerApp2\Views\Home\ScannerLog.cshtml 
+    ScannerApp2\Views\Home\ScannerLog.cshtml 
 
-The ScannerLog displays a table of all the scans.  It contains data of AccessLogID, AccessLocationID, StationID, AccessDate, IDCardNumber, and DeclineReason. 
+    The ScannerLog displays a table of all the scans.  It contains data of AccessLogID, AccessLocationID, StationID, 
+    AccessDate, IDCardNumber, and DeclineReason. 
 
  
 
 Web.config 
 
-ScannerApp2\Views\Web.config 
+    ScannerApp2\Views\Web.config 
 
-The Web.config contains a connectionString to connect to database. 
+    The Web.config contains a connectionString to connect to database. 
 
  
 
-Stored Procedures 
+**Stored Procedures **
 
 There are 6 stored procedures. 
 
